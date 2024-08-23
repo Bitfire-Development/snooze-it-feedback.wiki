@@ -33,53 +33,55 @@ If you want to start editing the files directly I recommend first opening the de
 
 Let's say you open your file and this is the shape you want to change:
 
-`   ``{`  
-  `"type":"rectangle",`  
-  `"elevation":20,`  
-  `"topStartCorner":{`  
-      `"type":"sharp",`  
-      `"size":0.0`  
-  `},`  
-  `"topEndCorner":{`  
-      `"type":"sharp",`  
-      `"size":0.0`  
-  `},`  
-  `"bottomStartCorner":{`  
-      `"type":"round",`  
-      `"size":0.5`  
-  `},`  
-  `"bottomEndCorner":{`  
-      `"type":"round",`  
-      `"size":0.5`  
-  `}`  
-`}`
-
+```
+{ 
+  "type":"rectangle",
+  "elevation":20,  
+  "topStartCorner":{  
+      "type":"sharp",  
+      "size":0.0  
+  },  
+  "topEndCorner":{  
+      "type":"sharp",  
+      "size":0.0  
+  },  
+  "bottomStartCorner":{  
+      "type":"round",  
+      "size":0.5  
+  },  
+  "bottomEndCorner":{  
+      "type":"round",  
+      "size":0.5  
+  }  
+}
+```
   
 
 As you can see the two upper corners are not rounded. Let's make them rounded, but with a size of 0.1 (which is different than the size of the bottom corners, which are 0.5). Then our shape becomes this:
 
   
-
-`{`  
-  `"type":"rectangle",`  
-  `"elevation":20,`  
-  `"topStartCorner":{`  
-      `"type":"round",`  
-      `"size":0.1`  
-  `},`  
-  `"topEndCorner":{`  
-      `"type":"round",`  
-      `"size":0.1`  
-  `},`  
-  `"bottomStartCorner":{`  
-      `"type":"round",`  
-      `"size":0.5`  
-  `},`  
-  `"bottomEndCorner":{`  
-      `"type":"round",`  
-      `"size":0.5`  
-  `}`  
-`}`  
+```
+{ 
+  "type":"rectangle",
+  "elevation":20,  
+  "topStartCorner":{  
+      "type":"round",  
+      "size":0.1  
+  },  
+  "topEndCorner":{  
+      "type":"round",  
+      "size":0.1  
+  },  
+  "bottomStartCorner":{  
+      "type":"round",  
+      "size":0.5  
+  },  
+  "bottomEndCorner":{  
+      "type":"round",  
+      "size":0.5  
+  }  
+}
+```
 
   
 
