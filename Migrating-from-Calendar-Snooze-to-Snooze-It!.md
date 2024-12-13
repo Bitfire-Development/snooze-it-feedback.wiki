@@ -6,7 +6,7 @@ If you haven't yet downloaded Snooze It!, you can download it [here](https://pla
 
 # Transferring your paid license
 
-﻿﻿﻿_If you want to support me and this new app, please consider buying the app again instead of transferring your license._
+_﻿﻿﻿If you want to support me and this new app, please consider buying the app again instead of transferring your license._
 
   
 
@@ -20,7 +20,7 @@ From there, you can follow the instructions on-screen to activate Pro mode using
 
   
 
-The calendar integration  
+# The calendar integration  
 ﻿To make sure that the new app can remind you of your calendar events, as Calendar Snooze did, we need to connect the app to your calendar. To do that we can use the calendar integration that is built into the new app. To set up this integration on an android device, you need to take the following steps:
 
 *   In the home screen menu, tap Integrations
