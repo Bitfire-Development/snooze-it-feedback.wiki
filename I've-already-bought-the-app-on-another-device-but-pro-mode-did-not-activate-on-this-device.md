@@ -1,6 +1,6 @@
 # If you've bought the old app (Calendar Snooze)
 
-If you've bought Calendar Snooze, you might have to re-activate your Calendar Snooze license on this new device. To do that, follow the instructions under 'transferring your paid license' [here](https://bitfire-development.uservoice.com/knowledgebase/articles/1951069).
+If you've bought Calendar Snooze, you might have to re-activate your Calendar Snooze license on this new device. To do that, follow the instructions under 'transferring your paid license' [here](https://github.com/Bitfire-Development/snooze-it-feedback/wiki/Migrating-from-Calendar-Snooze-to-Snooze-It!#transferring-your-paid-license).
 
 # In-app purchases
 
