@@ -16,7 +16,7 @@ If you've bought Calendar Snooze before it was no longer supported, you don't ha
 *   Tap the 3 dot icon in the corner of the screen
 *   Tap the option 'I've bought Calendar Snooze'
 
-From there, you can follow the instructions on-screen to activate Pro mode using your [Calendar Snooze order id](https://bitfire-development.uservoice.com/knowledgebase/articles/1956127).
+From there, you can follow the instructions on-screen to activate Pro mode using your [Calendar Snooze order id](https://redirect.bitfire-development.com/cs-order-id).
 
   
 
@@ -79,4 +79,4 @@ Instead of having one switch for the 'confirm to dismiss' popup for the whole ap
 
   
 
-If you have any other questions about the new app or how to use it, contact me via the [Q&A forum](https://bitfire-development.uservoice.com/forums/930391).
+If you have any other questions about the new app or how to use it, contact me via the [Q&A forum](https://redirect.bitfire-development.com/q-a-forum).
