@@ -2,7 +2,7 @@ If you've paid for pro mode, but pro mode was not activated, please follow the s
 
   
 
-Note that if you've bought my old app (Calendar Snooze) you should transfer your paid license using the steps described [here](https://bitfire-development.uservoice.com/knowledgebase/articles/1951069 "Link: https://bitfire-development.uservoice.com/knowledgebase/articles/1951069").
+Note that if you've bought my old app (Calendar Snooze) you should transfer your paid license using the steps described [here](https://github.com/Bitfire-Development/snooze-it-feedback/wiki/Migrating-from-Calendar-Snooze-to-Snooze-It!).
 
   
 
