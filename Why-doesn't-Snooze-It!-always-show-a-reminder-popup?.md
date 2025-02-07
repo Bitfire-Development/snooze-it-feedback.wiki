@@ -8,4 +8,4 @@ Sometimes, instead of interrupting the user and showing the reminder screen (lik
 
   
 
-There is a [thread in the ideas forum](https://bitfire-development.uservoice.com/forums/930313/suggestions/43853049) that would like to introduce an option to use the old behaviour (using androids 'draw over other apps' permission).
+There is a [thread in the ideas forum](https://github.com/Bitfire-Development/snooze-it-feedback/discussions/122) that would like to introduce an option to use the old behaviour (using androids 'draw over other apps' permission).
