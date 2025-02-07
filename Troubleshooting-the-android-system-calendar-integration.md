@@ -23,7 +23,7 @@ There are some common issues that lots of users experience while setting up the 
 
 # Known issue with repeating events
 
-There is a known issue where editing a repeating event in your calendar app might cause its reminders to disappear from Snooze It for a while. If you think you are experiencing this issue, please see the workarounds [here](https://bitfire-development.uservoice.com/forums/933085/suggestions/44687014 "Link: https://bitfire-development.uservoice.com/forums/933085/suggestions/44687014").
+There is a known issue where editing a repeating event in your calendar app might cause its reminders to disappear from Snooze It for a while. If you think you are experiencing this issue, please see the workarounds [here](https://github.com/Bitfire-Development/snooze-it-feedback/discussions/59).
 
 # Issues with outlook
 
